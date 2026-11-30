@@ -1,0 +1,6 @@
+JEJAKBUKTI SYNTHETIC EVIDENCE FILE #1
+Case ID: DEMO-CASE-2026-001
+Description: Synthetic log artifact for academic cryptography & secret sharing testbed.
+Timestamp: 2026-11-28T06:50:00+07:00
+Note: No sensitive or personal data.
+

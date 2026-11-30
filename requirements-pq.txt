@@ -1,0 +1,4 @@
+# Opsional: tanda tangan pascakuantum ML-DSA melalui liboqs.
+# Instalasi memerlukan pustaka C liboqs dan kompiler yang sesuai OS.
+-r requirements.txt
+liboqs-python

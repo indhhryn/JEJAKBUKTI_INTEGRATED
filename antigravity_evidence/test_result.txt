@@ -1,0 +1,142 @@
+COMPILEALL_EXIT=0
+============================= test session starts =============================
+platform win32 -- Python 3.12.8, pytest-9.2.0, pluggy-1.7.0 -- E:\KRIPTO\JEJAKBUKTI_FINAL\JEJAKBUKTI_INTEGRATED\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\KRIPTO\JEJAKBUKTI_FINAL\JEJAKBUKTI_INTEGRATED
+plugins: anyio-4.16.0
+collecting ... collected 62 items
+
+tests/test_core.py::MerkleTests::test_order_matters PASSED               [  1%]
+tests/test_core.py::MerkleTests::test_proof_all_sizes PASSED             [  3%]
+tests/test_core.py::MerkleTests::test_proof_rejects_wrong_data PASSED    [  4%]
+tests/test_core.py::SignerTests::test_roundtrip_and_tamper PASSED        [  6%]
+tests/test_core.py::SystemTests::test_auditor_cannot_upload PASSED       [  8%]
+tests/test_core.py::SystemTests::test_clean_state_passes PASSED          [  9%]
+tests/test_core.py::SystemTests::test_delete_detected PASSED             [ 11%]
+tests/test_core.py::SystemTests::test_duplicate_names_rejected PASSED    [ 12%]
+tests/test_core.py::SystemTests::test_extra_file_detected_on_upload_mode PASSED [ 14%]
+tests/test_core.py::SystemTests::test_flip_byte_detected PASSED          [ 16%]
+tests/test_core.py::SystemTests::test_handover_records_failed_integrity PASSED [ 17%]
+tests/test_core.py::SystemTests::test_handover_rules PASSED              [ 19%]
+tests/test_core.py::SystemTests::test_log_entry_delete_detected PASSED   [ 20%]
+tests/test_core.py::SystemTests::test_log_entry_edit_detected PASSED     [ 22%]
+tests/test_core.py::SystemTests::test_proof_package PASSED               [ 24%]
+tests/test_core.py::SystemTests::test_restore_all PASSED                 [ 25%]
+tests/test_core.py::SystemTests::test_sophisticated_attack_caught_by_signature PASSED [ 27%]
+tests/test_core.py::SystemTests::test_stored_root_changed PASSED         [ 29%]
+tests/test_core.py::SystemTests::test_swap_detected PASSED               [ 30%]
+tests/test_core.py::SystemTests::test_upload_mode_modified_file PASSED   [ 32%]
+tests/test_core.py::SystemTests::test_wrong_password PASSED              [ 33%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_checkpoint_external_trust_fingerprint PASSED [ 35%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_checkpoint_package_and_inclusion_proof PASSED [ 37%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_ciphertext_tamper_is_detected PASSED [ 38%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_experiment_metric_pipeline PASSED [ 40%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_experiment_summary_has_mean_and_standard_deviation PASSED [ 41%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_external_share_package_import_checks_signature_and_index PASSED [ 43%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_one_share_cannot_open_vault PASSED [ 45%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_plaintext_upload_comparison_does_not_need_vault_share PASSED [ 46%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_seal_can_restore_vault_even_if_all_vault_shares_are_lost PASSED [ 48%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_seal_recovery_refuses_invalid_seal_before_using_shares PASSED [ 50%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_seal_restore_reuses_original_ciphertext_bytes PASSED [ 51%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_secret_sharing_all_threshold_subsets PASSED [ 53%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_tampered_share_is_rejected_but_two_other_shares_work PASSED [ 54%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_two_of_three_shares_are_sufficient PASSED [ 56%]
+tests/test_integrated_extensions.py::IntegratedVaultTests::test_vault_is_ciphertext_and_audit_passes PASSED [ 58%]
+tests/test_sharing.py::ShamirTests::test_257_bit_prime_field_share_encoding PASSED [ 59%]
+tests/test_sharing.py::ShamirTests::test_any_k_of_n_recovers PASSED      [ 61%]
+tests/test_sharing.py::ShamirTests::test_checksum_detects_typo PASSED    [ 62%]
+tests/test_sharing.py::ShamirTests::test_duplicate_and_mixed_seals_rejected PASSED [ 64%]
+tests/test_sharing.py::ShamirTests::test_fewer_than_k_rejected PASSED    [ 66%]
+tests/test_sharing.py::ShamirTests::test_k_minus_1_shares_cannot_reconstruct PASSED [ 67%]
+tests/test_sharing.py::ShamirTests::test_more_than_k_also_works PASSED   [ 69%]
+tests/test_sharing.py::ShamirTests::test_parameter_validation PASSED     [ 70%]
+tests/test_sharing.py::ShamirTests::test_wrong_share_gives_wrong_key PASSED [ 72%]
+tests/test_sharing.py::SealTests::test_auditor_cannot_seal PASSED        [ 74%]
+tests/test_sharing.py::SealTests::test_chain_still_valid_after_seal_and_restore PASSED [ 75%]
+tests/test_sharing.py::SealTests::test_duplicate_share_not_double_counted PASSED [ 77%]
+tests/test_sharing.py::SealTests::test_fake_share_is_flagged_and_not_counted PASSED [ 79%]
+tests/test_sharing.py::SealTests::test_invalid_threshold PASSED          [ 80%]
+tests/test_sharing.py::SealTests::test_recover_with_k_shares PASSED      [ 82%]
+tests/test_sharing.py::SealTests::test_recover_with_other_k_subset PASSED [ 83%]
+tests/test_sharing.py::SealTests::test_recover_with_too_few PASSED       [ 85%]
+tests/test_sharing.py::SealTests::test_restore_after_deleted_file PASSED [ 87%]
+tests/test_sharing.py::SealTests::test_restore_after_modified_file PASSED [ 88%]
+tests/test_sharing.py::SealTests::test_restore_refused_with_too_few_shares PASSED [ 90%]
+tests/test_sharing.py::SealTests::test_seal_and_restore_do_not_change_holder PASSED [ 91%]
+tests/test_sharing.py::SealTests::test_seal_refused_for_tampered_batch PASSED [ 93%]
+tests/test_sharing.py::SealTests::test_shares_are_not_stored PASSED      [ 95%]
+tests/test_sharing.py::SealTests::test_tampered_ciphertext_detected PASSED [ 96%]
+tests/test_sharing.py::SealTests::test_tampered_seal_metadata_detected PASSED [ 98%]
+tests/test_sharing.py::SealTests::test_vault_not_changed_by_seal_and_audit_still_passes PASSED [100%]
+
+============================= 62 passed in 15.97s =============================
+PYTEST_EXIT=0
+liboqs-python faulthandler is disabled
+test_order_matters (tests.test_core.MerkleTests.test_order_matters) ... ok
+test_proof_all_sizes (tests.test_core.MerkleTests.test_proof_all_sizes) ... ok
+test_proof_rejects_wrong_data (tests.test_core.MerkleTests.test_proof_rejects_wrong_data) ... ok
+test_roundtrip_and_tamper (tests.test_core.SignerTests.test_roundtrip_and_tamper) ... ok
+test_auditor_cannot_upload (tests.test_core.SystemTests.test_auditor_cannot_upload) ... ok
+test_clean_state_passes (tests.test_core.SystemTests.test_clean_state_passes) ... ok
+test_delete_detected (tests.test_core.SystemTests.test_delete_detected) ... ok
+test_duplicate_names_rejected (tests.test_core.SystemTests.test_duplicate_names_rejected) ... ok
+test_extra_file_detected_on_upload_mode (tests.test_core.SystemTests.test_extra_file_detected_on_upload_mode) ... ok
+test_flip_byte_detected (tests.test_core.SystemTests.test_flip_byte_detected) ... ok
+test_handover_records_failed_integrity (tests.test_core.SystemTests.test_handover_records_failed_integrity) ... ok
+test_handover_rules (tests.test_core.SystemTests.test_handover_rules) ... ok
+test_log_entry_delete_detected (tests.test_core.SystemTests.test_log_entry_delete_detected) ... ok
+test_log_entry_edit_detected (tests.test_core.SystemTests.test_log_entry_edit_detected) ... ok
+test_proof_package (tests.test_core.SystemTests.test_proof_package) ... ok
+test_restore_all (tests.test_core.SystemTests.test_restore_all) ... ok
+test_sophisticated_attack_caught_by_signature (tests.test_core.SystemTests.test_sophisticated_attack_caught_by_signature) ... ok
+test_stored_root_changed (tests.test_core.SystemTests.test_stored_root_changed) ... ok
+test_swap_detected (tests.test_core.SystemTests.test_swap_detected) ... ok
+test_upload_mode_modified_file (tests.test_core.SystemTests.test_upload_mode_modified_file) ... ok
+test_wrong_password (tests.test_core.SystemTests.test_wrong_password) ... ok
+test_checkpoint_external_trust_fingerprint (tests.test_integrated_extensions.IntegratedVaultTests.test_checkpoint_external_trust_fingerprint) ... ok
+test_checkpoint_package_and_inclusion_proof (tests.test_integrated_extensions.IntegratedVaultTests.test_checkpoint_package_and_inclusion_proof) ... ok
+test_ciphertext_tamper_is_detected (tests.test_integrated_extensions.IntegratedVaultTests.test_ciphertext_tamper_is_detected) ... ok
+test_experiment_metric_pipeline (tests.test_integrated_extensions.IntegratedVaultTests.test_experiment_metric_pipeline) ... ok
+test_experiment_summary_has_mean_and_standard_deviation (tests.test_integrated_extensions.IntegratedVaultTests.test_experiment_summary_has_mean_and_standard_deviation) ... ok
+test_external_share_package_import_checks_signature_and_index (tests.test_integrated_extensions.IntegratedVaultTests.test_external_share_package_import_checks_signature_and_index) ... ok
+test_one_share_cannot_open_vault (tests.test_integrated_extensions.IntegratedVaultTests.test_one_share_cannot_open_vault) ... ok
+test_plaintext_upload_comparison_does_not_need_vault_share (tests.test_integrated_extensions.IntegratedVaultTests.test_plaintext_upload_comparison_does_not_need_vault_share) ... ok
+test_seal_can_restore_vault_even_if_all_vault_shares_are_lost (tests.test_integrated_extensions.IntegratedVaultTests.test_seal_can_restore_vault_even_if_all_vault_shares_are_lost) ... ok
+test_seal_recovery_refuses_invalid_seal_before_using_shares (tests.test_integrated_extensions.IntegratedVaultTests.test_seal_recovery_refuses_invalid_seal_before_using_shares) ... ok
+test_seal_restore_reuses_original_ciphertext_bytes (tests.test_integrated_extensions.IntegratedVaultTests.test_seal_restore_reuses_original_ciphertext_bytes) ... ok
+test_secret_sharing_all_threshold_subsets (tests.test_integrated_extensions.IntegratedVaultTests.test_secret_sharing_all_threshold_subsets) ... ok
+test_tampered_share_is_rejected_but_two_other_shares_work (tests.test_integrated_extensions.IntegratedVaultTests.test_tampered_share_is_rejected_but_two_other_shares_work) ... ok
+test_two_of_three_shares_are_sufficient (tests.test_integrated_extensions.IntegratedVaultTests.test_two_of_three_shares_are_sufficient) ... ok
+test_vault_is_ciphertext_and_audit_passes (tests.test_integrated_extensions.IntegratedVaultTests.test_vault_is_ciphertext_and_audit_passes) ... ok
+test_auditor_cannot_seal (tests.test_sharing.SealTests.test_auditor_cannot_seal) ... ok
+test_chain_still_valid_after_seal_and_restore (tests.test_sharing.SealTests.test_chain_still_valid_after_seal_and_restore) ... ok
+test_duplicate_share_not_double_counted (tests.test_sharing.SealTests.test_duplicate_share_not_double_counted) ... ok
+test_fake_share_is_flagged_and_not_counted (tests.test_sharing.SealTests.test_fake_share_is_flagged_and_not_counted) ... ok
+test_invalid_threshold (tests.test_sharing.SealTests.test_invalid_threshold) ... ok
+test_recover_with_k_shares (tests.test_sharing.SealTests.test_recover_with_k_shares) ... ok
+test_recover_with_other_k_subset (tests.test_sharing.SealTests.test_recover_with_other_k_subset) ... ok
+test_recover_with_too_few (tests.test_sharing.SealTests.test_recover_with_too_few) ... ok
+test_restore_after_deleted_file (tests.test_sharing.SealTests.test_restore_after_deleted_file) ... ok
+test_restore_after_modified_file (tests.test_sharing.SealTests.test_restore_after_modified_file) ... ok
+test_restore_refused_with_too_few_shares (tests.test_sharing.SealTests.test_restore_refused_with_too_few_shares) ... ok
+test_seal_and_restore_do_not_change_holder (tests.test_sharing.SealTests.test_seal_and_restore_do_not_change_holder) ... ok
+test_seal_refused_for_tampered_batch (tests.test_sharing.SealTests.test_seal_refused_for_tampered_batch) ... ok
+test_shares_are_not_stored (tests.test_sharing.SealTests.test_shares_are_not_stored) ... ok
+test_tampered_ciphertext_detected (tests.test_sharing.SealTests.test_tampered_ciphertext_detected) ... ok
+test_tampered_seal_metadata_detected (tests.test_sharing.SealTests.test_tampered_seal_metadata_detected) ... ok
+test_vault_not_changed_by_seal_and_audit_still_passes (tests.test_sharing.SealTests.test_vault_not_changed_by_seal_and_audit_still_passes) ... ok
+test_257_bit_prime_field_share_encoding (tests.test_sharing.ShamirTests.test_257_bit_prime_field_share_encoding) ... ok
+test_any_k_of_n_recovers (tests.test_sharing.ShamirTests.test_any_k_of_n_recovers) ... ok
+test_checksum_detects_typo (tests.test_sharing.ShamirTests.test_checksum_detects_typo) ... ok
+test_duplicate_and_mixed_seals_rejected (tests.test_sharing.ShamirTests.test_duplicate_and_mixed_seals_rejected) ... ok
+test_fewer_than_k_rejected (tests.test_sharing.ShamirTests.test_fewer_than_k_rejected) ... ok
+test_k_minus_1_shares_cannot_reconstruct (tests.test_sharing.ShamirTests.test_k_minus_1_shares_cannot_reconstruct) ... ok
+test_more_than_k_also_works (tests.test_sharing.ShamirTests.test_more_than_k_also_works) ... ok
+test_parameter_validation (tests.test_sharing.ShamirTests.test_parameter_validation) ... ok
+test_wrong_share_gives_wrong_key (tests.test_sharing.ShamirTests.test_wrong_share_gives_wrong_key) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 15.545s
+
+OK
+UNITTEST_EXIT=0

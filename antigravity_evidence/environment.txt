@@ -1,0 +1,9 @@
+﻿liboqs-python faulthandler is disabled
+OS: Windows-11-10.0.26200-SP0
+Python: 3.12.8
+Streamlit: 1.67.0
+Pandas: 2.3.3
+Cryptography: 46.0.7
+Graphviz: 0.21
+Pytest: 9.2.0
+oqs_mechanisms: 281
