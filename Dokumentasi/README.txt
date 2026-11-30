@@ -1,2 +1,0 @@
-Dokumentasi visual yang disertakan berasal dari folder Dokumentasi pada ZIP fondasi teman (capstone_app).
-Gambar-gambar ini adalah arsip tangkapan layar build teman sebelum integrasi/upgrade format share SS2, sehingga bukan bukti screenshot UI build final saat ini. Gunakan sebagai arsip visual asal; ambil screenshot baru dari versi final yang dijalankan di komputer kelompok untuk laporan/presentasi.
